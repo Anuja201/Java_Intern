@@ -13,3 +13,24 @@ A Java-based stock trading simulation platform.
 - Track profit/loss
 - View transaction history
 - Save portfolio data
+
+                    ┌─────────────┐
+                    │    Main     │
+                    └──────┬──────┘
+                           │
+                           ↓
+                 ┌──────────────────┐
+                 │ TradingService   │
+                 └───────┬──────────┘
+                         │
+              ┌──────────┴──────────┐
+              ↓                     ↓
+        ┌───────────┐          ┌───────────┐
+        │   Market  │          │    User   │
+        └─────┬─────┘          └─────┬─────┘
+              │                      │
+              ↓                      ↓
+           Stocks               Portfolio
+                                     │
+                                     ↓
+                               Transactions
